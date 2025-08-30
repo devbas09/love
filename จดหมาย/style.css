@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Kanit', 'Arial', sans-serif;
+  background: pink;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.box {
+  margin-top: 32px;
+  margin-bottom: 24px;
+  background: white;
+  border-radius: 20px;
+  padding: 24px 32px;
+  box-shadow: 0 2px 12px #f8bbd0;
+  font-size: 2rem;
+  color: #e75480;
+  text-align: center;
+}
+
+.text-box {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.cute-btn, .text-box1, .text-box2 {
+  background: linear-gradient(90deg, white 0%, white 100%);
+  border: none;
+  border-radius: 20px;
+  color: #ff94e8;
+  padding: 12px 32px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #f3f2f2;
+  transition: transform 0.15s;
+}
+.cute-btn:hover, .text-box1:hover, .text-box2:hover {
+  transform: scale(1.07);
+  background: linear-gradient(90deg, #ffe4e1 0%, #ffb6c1 100%);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  overflow: auto;
+  background: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 32px 24px;
+  border-radius: 18px;
+  width: 90vw;
+  max-width: 420px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 16px #f8bbd0;
+  text-align: center;
+}
+
+.close {
+  color: #e75480;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  position: absolute;
+  top: 18px;
+  right: 32px;
+}
+.close:hover { color: #ff69b4; }
+
+@media (max-width: 600px) {
+  .box {
+    font-size: 1.2rem;
+    padding: 16px 8px;
+  }
+  .text-box {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .cute-btn, .text-box1, .text-box2 {
+    font-size: 1rem;
+    padding: 10px 0;
+    width: 90vw;
+    max-width: 300px;
+  }
+  .modal-content {
+    padding: 18px 6px;
+    height: 160px;
+    max-width: 98vw;
+  }

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For you</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="book.png">
+</head>
+<body>
+    <div class="box">
+        <div class="text">รักเค้าไหม</div>
+    </div>
+<div class="text-box">
+    <button class="text-box1" onclick="showModal('เย้ๆๆๆๆรักเหมือนกานนน', '/รูป.png/快乐-跳舞.gif')">รักกกกกกก</button>
+    <button class="text-box2" onclick="showModal('โอเชชช', '/รูป.png/bubu-dudu-sseeyall.gif')">ไม่รัก</button>
+</div>
+<div id="myModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modalImg" src="" alt="GIF" style="width:120px; margin-bottom:12px;">
+    <span id="modalText"></span>
+  </div>
+</div>
+<script>
+  function showModal(text, imgSrc) {
+    document.getElementById('modalText').innerText = text;
+    document.getElementById('modalImg').src = imgSrc;
+    document.getElementById('myModal').style.display = "block";
+  }
+  function closeModal() {
+    document.getElementById('myModal').style.display = "none";
+  }
+  window.onclick = function(event) {
+    var modal = document.getElementById('myModal');
+    if (event.target == modal) {
+      modal.style.display = "none";
+    }
+  }
+</script>
+</body>
+</html>
